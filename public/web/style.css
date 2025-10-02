@@ -1,0 +1,15 @@
+.sign {
+    background-image: url(signup.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.signup2 {
+    background-image: url(signup2.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+ 
